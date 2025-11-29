@@ -22,3 +22,32 @@
 <h3>section3</h3>
 
 
+<!-- paragraph tag -->
+<h1>welcome to my coding blog</h1>
+<h2>introduction to web web developement</h2>
+<p>this is web dev</p>
+
+<hr>
+
+<h2>html basic</h2>
+<p> HTML IS THE FOUNDATION OF WEB DEV</p>
+
+<H2>CSS FOR STYLING</H2>
+<P>CSS IS USED TO MAKE WEBSITE STYLISH</P>
+
+<HR>
+    
+    <HR>
+
+
+<P>HELLO MY NAME IS SHRADDHA SINGH <BR> 
+I AM FROM RAEBARELI </P>
+MY HOBBIES  <BR> I LOVE MUSIC 
+
+
+
+<PRE>MY NAME IS SHRADDHA SINGH I AM FROM RAEBARELI 
+    I LOVE MUSIC 
+    I LOVE STUDY 
+    I LOVE MY FMLY
+</PRE>
